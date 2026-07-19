@@ -1,15 +1,5 @@
-foods = []
-prices = []
-total = 0.0
-while True:
-    food = input("Enter food item (or 'q' to finish): ")
-    if food.lower() == 'q':
-        break
-    price = float(input(f"Enter price for {food}: "))
-    foods.append(food)
-    prices.append(price)
-    total += price
-print("Shopping Cart:")
-for i in range(len(foods)):
-    print(f"{foods[i]}: ${prices[i]:.2f}")
-print(f"Total: ${total:.2f}")
+item = input("What item would you like to buy?: ")
+price = float(input("What is the price of the item?: "))
+quantity = int(input("How many of this item would you like to buy?: "))
+total = price * quantity
+print (f"The total cost for {quantity} x {item}(s) is: ${total:.2f}")
